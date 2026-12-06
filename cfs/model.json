@@ -1,0 +1,984 @@
+{
+ "nodes": [
+  "cf",
+  "ci_lab",
+  "cs",
+  "ds",
+  "es",
+  "evs",
+  "fm",
+  "hk",
+  "hs",
+  "lc",
+  "md",
+  "mm",
+  "sample_app",
+  "sb",
+  "sbn",
+  "sc",
+  "sch_lab",
+  "tbl",
+  "time",
+  "to_lab"
+ ],
+ "edges": [
+  {
+   "src": "sch_lab",
+   "dst": "es",
+   "mid": "CFE_ES_SEND_HK_MID",
+   "period_ms": 4000,
+   "trigger": "send_hk",
+   "sem": "cmd"
+  },
+  {
+   "src": "sch_lab",
+   "dst": "evs",
+   "mid": "CFE_EVS_SEND_HK_MID",
+   "period_ms": 4200,
+   "trigger": "send_hk",
+   "sem": "cmd"
+  },
+  {
+   "src": "sch_lab",
+   "dst": "time",
+   "mid": "CFE_TIME_SEND_HK_MID",
+   "period_ms": 4400,
+   "trigger": "send_hk",
+   "sem": "cmd"
+  },
+  {
+   "src": "sch_lab",
+   "dst": "sb",
+   "mid": "CFE_SB_SEND_HK_MID",
+   "period_ms": 4600,
+   "trigger": "send_hk",
+   "sem": "cmd"
+  },
+  {
+   "src": "sch_lab",
+   "dst": "tbl",
+   "mid": "CFE_TBL_SEND_HK_MID",
+   "period_ms": 4800,
+   "trigger": "send_hk",
+   "sem": "cmd"
+  },
+  {
+   "src": "sch_lab",
+   "dst": "ci_lab",
+   "mid": "CI_LAB_SEND_HK_MID",
+   "period_ms": 5000,
+   "trigger": "send_hk",
+   "sem": "cmd"
+  },
+  {
+   "src": "sch_lab",
+   "dst": "to_lab",
+   "mid": "TO_LAB_SEND_HK_MID",
+   "period_ms": 5200,
+   "trigger": "send_hk",
+   "sem": "cmd"
+  },
+  {
+   "src": "sch_lab",
+   "dst": "sample_app",
+   "mid": "SAMPLE_APP_SEND_HK_MID",
+   "period_ms": 5400,
+   "trigger": "send_hk",
+   "sem": "cmd"
+  },
+  {
+   "src": "sch_lab",
+   "dst": "cf",
+   "mid": "CF_SEND_HK_MID",
+   "period_ms": 5600,
+   "trigger": "send_hk",
+   "sem": "cmd"
+  },
+  {
+   "src": "sch_lab",
+   "dst": "cf",
+   "mid": "CF_WAKE_UP_MID",
+   "period_ms": 100,
+   "trigger": "wakeup",
+   "sem": "cmd"
+  },
+  {
+   "src": "sch_lab",
+   "dst": "md",
+   "mid": "MD_SEND_HK_MID",
+   "period_ms": 5800,
+   "trigger": "send_hk",
+   "sem": "cmd"
+  },
+  {
+   "src": "sch_lab",
+   "dst": "hs",
+   "mid": "HS_SEND_HK_MID",
+   "period_ms": 6000,
+   "trigger": "send_hk",
+   "sem": "cmd"
+  },
+  {
+   "src": "sch_lab",
+   "dst": "sc",
+   "mid": "SC_SEND_HK_MID",
+   "period_ms": 6200,
+   "trigger": "send_hk",
+   "sem": "cmd"
+  },
+  {
+   "src": "sch_lab",
+   "dst": "sc",
+   "mid": "SC_WAKEUP_MID",
+   "period_ms": 1000,
+   "trigger": "wakeup",
+   "sem": "cmd"
+  },
+  {
+   "src": "sch_lab",
+   "dst": "fm",
+   "mid": "FM_SEND_HK_MID",
+   "period_ms": 6600,
+   "trigger": "send_hk",
+   "sem": "cmd"
+  },
+  {
+   "src": "sch_lab",
+   "dst": "ds",
+   "mid": "DS_SEND_HK_MID",
+   "period_ms": 6800,
+   "trigger": "send_hk",
+   "sem": "cmd"
+  },
+  {
+   "src": "sch_lab",
+   "dst": "lc",
+   "mid": "LC_SEND_HK_MID",
+   "period_ms": 7000,
+   "trigger": "send_hk",
+   "sem": "cmd"
+  },
+  {
+   "src": "sch_lab",
+   "dst": "cs",
+   "mid": "CS_SEND_HK_MID",
+   "period_ms": 7200,
+   "trigger": "send_hk",
+   "sem": "cmd"
+  },
+  {
+   "src": "sch_lab",
+   "dst": "cs",
+   "mid": "CS_BACKGROUND_CYCLE_MID",
+   "period_ms": 500,
+   "trigger": "wakeup",
+   "sem": "cmd"
+  },
+  {
+   "src": "sch_lab",
+   "dst": "mm",
+   "mid": "MM_SEND_HK_MID",
+   "period_ms": 7400,
+   "trigger": "send_hk",
+   "sem": "cmd"
+  },
+  {
+   "src": "sch_lab",
+   "dst": "hk",
+   "mid": "HK_SEND_HK_MID",
+   "period_ms": 7600,
+   "trigger": "send_hk",
+   "sem": "cmd"
+  },
+  {
+   "src": "es",
+   "dst": "to_lab",
+   "mid": "CFE_ES_APP_TLM_MID",
+   "period_ms": 4000,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "es",
+   "dst": "ds",
+   "mid": "CFE_ES_APP_TLM_MID",
+   "period_ms": 4000,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "es",
+   "dst": "to_lab",
+   "mid": "CFE_ES_HK_TLM_MID",
+   "period_ms": 4000,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "es",
+   "dst": "ds",
+   "mid": "CFE_ES_HK_TLM_MID",
+   "period_ms": 4000,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "es",
+   "dst": "hk",
+   "mid": "CFE_ES_HK_TLM_MID",
+   "period_ms": 4000,
+   "trigger": "tlm",
+   "sem": "sampling"
+  },
+  {
+   "src": "es",
+   "dst": "to_lab",
+   "mid": "CFE_ES_MEMSTATS_TLM_MID",
+   "period_ms": 4000,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "es",
+   "dst": "ds",
+   "mid": "CFE_ES_MEMSTATS_TLM_MID",
+   "period_ms": 4000,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "evs",
+   "dst": "to_lab",
+   "mid": "CFE_EVS_HK_TLM_MID",
+   "period_ms": 4200,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "evs",
+   "dst": "ds",
+   "mid": "CFE_EVS_HK_TLM_MID",
+   "period_ms": 4200,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "evs",
+   "dst": "hk",
+   "mid": "CFE_EVS_HK_TLM_MID",
+   "period_ms": 4200,
+   "trigger": "tlm",
+   "sem": "sampling"
+  },
+  {
+   "src": "evs",
+   "dst": "to_lab",
+   "mid": "CFE_EVS_LONG_EVENT_MSG_MID",
+   "period_ms": 4200,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "evs",
+   "dst": "ds",
+   "mid": "CFE_EVS_LONG_EVENT_MSG_MID",
+   "period_ms": 4200,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "sb",
+   "dst": "ds",
+   "mid": "CFE_SB_ALLSUBS_TLM_MID",
+   "period_ms": 4600,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "sb",
+   "dst": "to_lab",
+   "mid": "CFE_SB_HK_TLM_MID",
+   "period_ms": 4600,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "sb",
+   "dst": "ds",
+   "mid": "CFE_SB_HK_TLM_MID",
+   "period_ms": 4600,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "sb",
+   "dst": "hk",
+   "mid": "CFE_SB_HK_TLM_MID",
+   "period_ms": 4600,
+   "trigger": "tlm",
+   "sem": "sampling"
+  },
+  {
+   "src": "sb",
+   "dst": "ds",
+   "mid": "CFE_SB_ONESUB_TLM_MID",
+   "period_ms": 4600,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "sb",
+   "dst": "to_lab",
+   "mid": "CFE_SB_STATS_TLM_MID",
+   "period_ms": 4600,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "sb",
+   "dst": "ds",
+   "mid": "CFE_SB_STATS_TLM_MID",
+   "period_ms": 4600,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "tbl",
+   "dst": "to_lab",
+   "mid": "CFE_TBL_HK_TLM_MID",
+   "period_ms": 4800,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "tbl",
+   "dst": "ds",
+   "mid": "CFE_TBL_HK_TLM_MID",
+   "period_ms": 4800,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "tbl",
+   "dst": "hk",
+   "mid": "CFE_TBL_HK_TLM_MID",
+   "period_ms": 4800,
+   "trigger": "tlm",
+   "sem": "sampling"
+  },
+  {
+   "src": "tbl",
+   "dst": "to_lab",
+   "mid": "CFE_TBL_REG_TLM_MID",
+   "period_ms": 4800,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "tbl",
+   "dst": "ds",
+   "mid": "CFE_TBL_REG_TLM_MID",
+   "period_ms": 4800,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "time",
+   "dst": "to_lab",
+   "mid": "CFE_TIME_DIAG_TLM_MID",
+   "period_ms": 4400,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "time",
+   "dst": "ds",
+   "mid": "CFE_TIME_DIAG_TLM_MID",
+   "period_ms": 4400,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "time",
+   "dst": "to_lab",
+   "mid": "CFE_TIME_HK_TLM_MID",
+   "period_ms": 4400,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "time",
+   "dst": "ds",
+   "mid": "CFE_TIME_HK_TLM_MID",
+   "period_ms": 4400,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "time",
+   "dst": "hk",
+   "mid": "CFE_TIME_HK_TLM_MID",
+   "period_ms": 4400,
+   "trigger": "tlm",
+   "sem": "sampling"
+  },
+  {
+   "src": "cf",
+   "dst": "to_lab",
+   "mid": "CF_CH0_TX_MID",
+   "period_ms": 5600,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "cf",
+   "dst": "to_lab",
+   "mid": "CF_CH1_TX_MID",
+   "period_ms": 5600,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "cf",
+   "dst": "to_lab",
+   "mid": "CF_EOT_TLM_MID",
+   "period_ms": 5600,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "cf",
+   "dst": "to_lab",
+   "mid": "CF_HK_TLM_MID",
+   "period_ms": 5600,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "ci_lab",
+   "dst": "to_lab",
+   "mid": "CI_LAB_HK_TLM_MID",
+   "period_ms": 5000,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "cs",
+   "dst": "to_lab",
+   "mid": "CS_HK_TLM_MID",
+   "period_ms": 7200,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "ds",
+   "dst": "to_lab",
+   "mid": "DS_HK_TLM_MID",
+   "period_ms": 6800,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "ds",
+   "dst": "ds",
+   "mid": "DS_HK_TLM_MID",
+   "period_ms": 6800,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "fm",
+   "dst": "to_lab",
+   "mid": "FM_DIR_LIST_TLM_MID",
+   "period_ms": 6600,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "fm",
+   "dst": "to_lab",
+   "mid": "FM_FILE_INFO_TLM_MID",
+   "period_ms": 6600,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "fm",
+   "dst": "to_lab",
+   "mid": "FM_HK_TLM_MID",
+   "period_ms": 6600,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "fm",
+   "dst": "to_lab",
+   "mid": "FM_MONITOR_TLM_MID",
+   "period_ms": 6600,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "fm",
+   "dst": "to_lab",
+   "mid": "FM_OPEN_FILES_TLM_MID",
+   "period_ms": 6600,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "hk",
+   "dst": "to_lab",
+   "mid": "HK_HK_TLM_MID",
+   "period_ms": 7600,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "hs",
+   "dst": "to_lab",
+   "mid": "HS_HK_TLM_MID",
+   "period_ms": 6000,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "lc",
+   "dst": "to_lab",
+   "mid": "LC_HK_TLM_MID",
+   "period_ms": 7000,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "md",
+   "dst": "to_lab",
+   "mid": "MD_HK_TLM_MID",
+   "period_ms": 5800,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "mm",
+   "dst": "to_lab",
+   "mid": "MM_HK_TLM_MID",
+   "period_ms": 7400,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "sample_app",
+   "dst": "to_lab",
+   "mid": "SAMPLE_APP_HK_TLM_MID",
+   "period_ms": 5400,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "sbn",
+   "dst": "to_lab",
+   "mid": "SBN_HKMYSUBS_TLM_MID",
+   "period_ms": null,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "sbn",
+   "dst": "to_lab",
+   "mid": "SBN_HKNET_TLM_MID",
+   "period_ms": null,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "sbn",
+   "dst": "to_lab",
+   "mid": "SBN_HKPEERSUBS_TLM_MID",
+   "period_ms": null,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "sbn",
+   "dst": "to_lab",
+   "mid": "SBN_HKPEER_TLM_MID",
+   "period_ms": null,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "sbn",
+   "dst": "to_lab",
+   "mid": "SBN_HK_TLM_MID",
+   "period_ms": null,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "sc",
+   "dst": "to_lab",
+   "mid": "SC_HK_TLM_MID",
+   "period_ms": 6200,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "to_lab",
+   "dst": "to_lab",
+   "mid": "TO_LAB_DATA_TYPES_MID",
+   "period_ms": 5200,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "to_lab",
+   "dst": "to_lab",
+   "mid": "TO_LAB_HK_TLM_MID",
+   "period_ms": 5200,
+   "trigger": "tlm",
+   "sem": "queue"
+  },
+  {
+   "src": "hk",
+   "dst": "to_lab",
+   "mid": "HK_COMBINED_PKT1_MID",
+   "period_ms": 7600,
+   "trigger": "combined",
+   "sem": "queue"
+  }
+ ],
+ "mids": {
+  "CI_LAB_CMD_MID": 6276,
+  "CI_LAB_SEND_HK_MID": 6277,
+  "CI_LAB_READ_UPLINK_MID": 6278,
+  "CI_LAB_HK_TLM_MID": 2180,
+  "HS_CMD_MID": 6318,
+  "HS_SEND_HK_MID": 6319,
+  "HS_WAKEUP_MID": 6320,
+  "HS_HK_TLM_MID": 2221,
+  "MM_CMD_MID": 6280,
+  "MM_SEND_HK_MID": 6281,
+  "MM_HK_TLM_MID": 2183,
+  "FM_CMD_MID": 6284,
+  "FM_SEND_HK_MID": 6285,
+  "FM_HK_TLM_MID": 2186,
+  "FM_FILE_INFO_TLM_MID": 2187,
+  "FM_DIR_LIST_TLM_MID": 2188,
+  "FM_OPEN_FILES_TLM_MID": 2189,
+  "FM_MONITOR_TLM_MID": 2190,
+  "TO_LAB_CMD_MID": 6272,
+  "TO_LAB_SEND_HK_MID": 6273,
+  "TO_LAB_HK_TLM_MID": 2176,
+  "TO_LAB_DATA_TYPES_MID": 2177,
+  "CF_CMD_MID": 6323,
+  "CF_SEND_HK_MID": 6324,
+  "CF_WAKE_UP_MID": 6325,
+  "CF_HK_TLM_MID": 2224,
+  "CF_EOT_TLM_MID": 2227,
+  "CF_CH0_RX_MID": 6344,
+  "CF_CH1_RX_MID": 6345,
+  "CF_CH0_TX_MID": 2242,
+  "CF_CH1_TX_MID": 2243,
+  "SC_CMD_MID": 6313,
+  "SC_SEND_HK_MID": 6314,
+  "SC_WAKEUP_MID": 6315,
+  "SC_HK_TLM_MID": 2218,
+  "SAMPLE_APP_CMD_MID": 6274,
+  "SAMPLE_APP_SEND_HK_MID": 6275,
+  "SAMPLE_APP_HK_TLM_MID": 2179,
+  "CS_CMD_MID": 6303,
+  "CS_SEND_HK_MID": 6304,
+  "CS_BACKGROUND_CYCLE_MID": 6305,
+  "CS_HK_TLM_MID": 2212,
+  "DS_CMD_MID": 6331,
+  "DS_SEND_HK_MID": 6332,
+  "DS_HK_TLM_MID": 2232,
+  "DS_DIAG_TLM_MID": 2233,
+  "DS_COMP_TLM_MID": 2234,
+  "HK_CMD_MID": 6298,
+  "HK_SEND_HK_MID": 6299,
+  "HK_SEND_COMBINED_PKT_MID": 6300,
+  "HK_HK_TLM_MID": 2203,
+  "HK_COMBINED_PKT1_MID": 2204,
+  "HK_COMBINED_PKT2_MID": 2205,
+  "HK_COMBINED_PKT3_MID": 2206,
+  "HK_COMBINED_PKT4_MID": 2207,
+  "LC_CMD_MID": 6308,
+  "LC_SEND_HK_MID": 6309,
+  "LC_SAMPLE_AP_MID": 6310,
+  "LC_HK_TLM_MID": 2215,
+  "MD_CMD_MID": 6288,
+  "MD_SEND_HK_MID": 6289,
+  "MD_WAKEUP_MID": 6290,
+  "MD_HK_TLM_MID": 2192,
+  "CFE_EVS_CMD_MID": 6145,
+  "CFE_EVS_SEND_HK_MID": 6153,
+  "CFE_EVS_HK_TLM_MID": 2049,
+  "CFE_EVS_LONG_EVENT_MSG_MID": 2056,
+  "CFE_EVS_SHORT_EVENT_MSG_MID": 2057,
+  "CFE_ES_CMD_MID": 6150,
+  "CFE_ES_SEND_HK_MID": 6152,
+  "CFE_ES_HK_TLM_MID": 2048,
+  "CFE_ES_APP_TLM_MID": 2059,
+  "CFE_ES_MEMSTATS_TLM_MID": 2064,
+  "CFE_TBL_CMD_MID": 6148,
+  "CFE_TBL_SEND_HK_MID": 6156,
+  "CFE_TBL_HK_TLM_MID": 2052,
+  "CFE_TBL_REG_TLM_MID": 2060,
+  "CFE_SB_CMD_MID": 6147,
+  "CFE_SB_SEND_HK_MID": 6155,
+  "CFE_SB_SUB_RPT_CTRL_MID": 6158,
+  "CFE_SB_HK_TLM_MID": 2051,
+  "CFE_SB_STATS_TLM_MID": 2058,
+  "CFE_SB_ALLSUBS_TLM_MID": 2061,
+  "CFE_SB_ONESUB_TLM_MID": 2062,
+  "CFE_TIME_CMD_MID": 6149,
+  "CFE_TIME_SEND_HK_MID": 6157,
+  "CFE_TIME_TONE_CMD_MID": 6160,
+  "CFE_TIME_ONEHZ_CMD_MID": 6161,
+  "CFE_TIME_HK_TLM_MID": 2053,
+  "CFE_TIME_DIAG_TLM_MID": 2054,
+  "SBN_CMD_MID": 6394,
+  "SBN_HK_TLM_MID": 2299,
+  "SBN_HKNET_TLM_MID": 2300,
+  "SBN_HKPEER_TLM_MID": 2301,
+  "SBN_HKMYSUBS_TLM_MID": 2302,
+  "SBN_HKPEERSUBS_TLM_MID": 2303
+ },
+ "sched": [
+  {
+   "mid": "CFE_ES_SEND_HK_MID",
+   "period_ms": 4000,
+   "cc": 0
+  },
+  {
+   "mid": "CFE_EVS_SEND_HK_MID",
+   "period_ms": 4200,
+   "cc": 0
+  },
+  {
+   "mid": "CFE_TIME_SEND_HK_MID",
+   "period_ms": 4400,
+   "cc": 0
+  },
+  {
+   "mid": "CFE_SB_SEND_HK_MID",
+   "period_ms": 4600,
+   "cc": 0
+  },
+  {
+   "mid": "CFE_TBL_SEND_HK_MID",
+   "period_ms": 4800,
+   "cc": 0
+  },
+  {
+   "mid": "CI_LAB_SEND_HK_MID",
+   "period_ms": 5000,
+   "cc": 0
+  },
+  {
+   "mid": "TO_LAB_SEND_HK_MID",
+   "period_ms": 5200,
+   "cc": 0
+  },
+  {
+   "mid": "SAMPLE_APP_SEND_HK_MID",
+   "period_ms": 5400,
+   "cc": 0
+  },
+  {
+   "mid": "CF_SEND_HK_MID",
+   "period_ms": 5600,
+   "cc": 0
+  },
+  {
+   "mid": "CF_WAKE_UP_MID",
+   "period_ms": 100,
+   "cc": 0
+  },
+  {
+   "mid": "MD_SEND_HK_MID",
+   "period_ms": 5800,
+   "cc": 0
+  },
+  {
+   "mid": "HS_SEND_HK_MID",
+   "period_ms": 6000,
+   "cc": 0
+  },
+  {
+   "mid": "SC_SEND_HK_MID",
+   "period_ms": 6200,
+   "cc": 0
+  },
+  {
+   "mid": "SC_WAKEUP_MID",
+   "period_ms": 1000,
+   "cc": 0
+  },
+  {
+   "mid": "FM_SEND_HK_MID",
+   "period_ms": 6600,
+   "cc": 0
+  },
+  {
+   "mid": "DS_SEND_HK_MID",
+   "period_ms": 6800,
+   "cc": 0
+  },
+  {
+   "mid": "LC_SEND_HK_MID",
+   "period_ms": 7000,
+   "cc": 0
+  },
+  {
+   "mid": "CS_SEND_HK_MID",
+   "period_ms": 7200,
+   "cc": 0
+  },
+  {
+   "mid": "CS_BACKGROUND_CYCLE_MID",
+   "period_ms": 500,
+   "cc": 0
+  },
+  {
+   "mid": "MM_SEND_HK_MID",
+   "period_ms": 7400,
+   "cc": 0
+  },
+  {
+   "mid": "HK_SEND_HK_MID",
+   "period_ms": 7600,
+   "cc": 0
+  }
+ ],
+ "hk_inputs": [
+  "CFE_EVS_HK_TLM_MID",
+  "CFE_TIME_HK_TLM_MID",
+  "CFE_SB_HK_TLM_MID",
+  "CFE_ES_HK_TLM_MID",
+  "CFE_TBL_HK_TLM_MID"
+ ],
+ "ds_subs": [
+  "CFE_ES_HK_TLM_MID",
+  "CFE_EVS_HK_TLM_MID",
+  "CFE_SB_HK_TLM_MID",
+  "CFE_TBL_HK_TLM_MID",
+  "CFE_TIME_HK_TLM_MID",
+  "CFE_TIME_DIAG_TLM_MID",
+  "CFE_EVS_LONG_EVENT_MSG_MID",
+  "CFE_SB_STATS_TLM_MID",
+  "CFE_ES_APP_TLM_MID",
+  "CFE_TBL_REG_TLM_MID",
+  "CFE_SB_ALLSUBS_TLM_MID",
+  "CFE_SB_ONESUB_TLM_MID",
+  "CFE_ES_MEMSTATS_TLM_MID",
+  "DS_HK_TLM_MID"
+ ],
+ "to_lab_subs": [
+  "TO_LAB_HK_TLM_MID",
+  "TO_LAB_DATA_TYPES_MID",
+  "CI_LAB_HK_TLM_MID",
+  "CFE_ES_HK_TLM_MID",
+  "CFE_EVS_HK_TLM_MID",
+  "CFE_SB_HK_TLM_MID",
+  "CFE_TBL_HK_TLM_MID",
+  "CFE_TIME_HK_TLM_MID",
+  "CFE_TIME_DIAG_TLM_MID",
+  "CFE_SB_STATS_TLM_MID",
+  "CFE_TBL_REG_TLM_MID",
+  "CFE_EVS_LONG_EVENT_MSG_MID",
+  "CFE_ES_APP_TLM_MID",
+  "CFE_ES_MEMSTATS_TLM_MID",
+  "SAMPLE_APP_HK_TLM_MID",
+  "CF_HK_TLM_MID",
+  "CF_EOT_TLM_MID",
+  "CF_CH0_TX_MID",
+  "CF_CH1_TX_MID",
+  "MD_HK_TLM_MID",
+  "HS_HK_TLM_MID",
+  "HK_HK_TLM_MID",
+  "MM_HK_TLM_MID",
+  "SC_HK_TLM_MID",
+  "FM_HK_TLM_MID",
+  "FM_FILE_INFO_TLM_MID",
+  "FM_DIR_LIST_TLM_MID",
+  "FM_OPEN_FILES_TLM_MID",
+  "FM_MONITOR_TLM_MID",
+  "DS_HK_TLM_MID",
+  "LC_HK_TLM_MID",
+  "CS_HK_TLM_MID",
+  "SBN_HK_TLM_MID",
+  "SBN_HKNET_TLM_MID",
+  "SBN_HKPEER_TLM_MID",
+  "SBN_HKMYSUBS_TLM_MID",
+  "SBN_HKPEERSUBS_TLM_MID"
+ ],
+ "subs": {
+  "ci_lab": [
+   "CI_LAB_CMD_MID",
+   "CI_LAB_READ_UPLINK_MID",
+   "CI_LAB_SEND_HK_MID"
+  ],
+  "to_lab": [
+   "TO_LAB_CMD_MID",
+   "TO_LAB_SEND_HK_MID"
+  ],
+  "sample_app": [
+   "SAMPLE_APP_CMD_MID",
+   "SAMPLE_APP_SEND_HK_MID"
+  ],
+  "lc": [
+   "LC_CMD_MID",
+   "LC_SAMPLE_AP_MID",
+   "LC_SEND_HK_MID"
+  ],
+  "cf": [],
+  "ds": [
+   "DS_CMD_MID",
+   "DS_SEND_HK_MID"
+  ],
+  "fm": [
+   "FM_CMD_MID",
+   "FM_SEND_HK_MID"
+  ],
+  "hk": [
+   "HK_CMD_MID",
+   "HK_SEND_COMBINED_PKT_MID",
+   "HK_SEND_HK_MID"
+  ],
+  "hs": [
+   "CFE_EVS_LONG_EVENT_MSG_MID",
+   "CFE_EVS_SHORT_EVENT_MSG_MID",
+   "HS_CMD_MID",
+   "HS_SEND_HK_MID",
+   "HS_WAKEUP_MID"
+  ],
+  "mm": [
+   "MM_CMD_MID",
+   "MM_SEND_HK_MID"
+  ],
+  "sc": [
+   "SC_CMD_MID",
+   "SC_SEND_HK_MID",
+   "SC_WAKEUP_MID"
+  ],
+  "md": [
+   "MD_CMD_MID",
+   "MD_SEND_HK_MID",
+   "MD_WAKEUP_MID"
+  ],
+  "cs": [
+   "CS_BACKGROUND_CYCLE_MID",
+   "CS_CMD_MID",
+   "CS_SEND_HK_MID"
+  ],
+  "sbn": [
+   "SBN_CMD_MID"
+  ],
+  "sch_lab": [
+   "CFE_TIME_ONEHZ_CMD_MID"
+  ]
+ },
+ "tick_ms": 100
+}

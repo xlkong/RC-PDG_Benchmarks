@@ -1,0 +1,221 @@
+CFE_PSP: Default Reset SubType = 1
+CFE_PSP: Default CPU ID = 1
+CFE_PSP: Default Spacecraft ID = 66
+CFE_PSP: Default CPU Name: cpu1
+OS_Posix_GetSchedulerParams():206:Policy 1: available, min-max: 1-99
+OS_Posix_GetSchedulerParams():206:Policy 2: available, min-max: 1-99
+OS_Posix_TaskAPI_Impl_Init():394:Selected policy 2 for RT tasks, root task = 99
+OS_Posix_TaskAPI_Impl_Init():412:Could not setschedparam in main thread: Operation not permitted (1)
+CFE_PSP: initializing module 'soft_timebase' with ID 0110ff00
+CFE_PSP: Instantiated software timebase 'cFS-Master' running at 10000 usec
+CFE_PSP: initializing module 'timebase_posix_clock' with ID 0110ff01
+CFE_PSP: Using POSIX monotonic clock as CFE timebase
+CFE_PSP: initializing module 'eeprom_mmap_file' with ID 0110ff02
+CFE_PSP: Using MMAP simulated EEPROM implementation
+CFE_PSP: initializing module 'port_notimpl' with ID 0110ff03
+CFE_PSP: I/O Port access not implemented
+CFE_PSP: EEPROM Range (2) created: Start Address = FFFFAB54F000, Size = 00080000 Status = 0
+CFE_PSP: initializing module 'iodriver' with ID 0110ff04
+CFE_PSP: initializing module 'linux_sysmon' with ID 0110ff05
+CFE_PSP: initializing module 'endian_api' with ID 0110ff06
+CFE_PSP: Host CPU Endian=LITTLE
+CFE_PSP: initializing module 'ram_notimpl' with ID 0110ff07
+CFE_PSP: Physical RAM access not implemented
+CFE_PSP: Normal exit from previous cFE instance
+CFE_PSP: Starting the cFE with a PROCESSOR reset.
+1980-001-01:03:51.53823 CFE_ES_Main: CFE_ES_Main in EARLY_INIT state
+1980-001-01:03:51.53835 CFE_ES_InitializeFileSystems: Volatile Disk has 100 Percent free space.
+CFE_PSP: CFE_PSP_AttachExceptions called
+1980-001-01:03:51.53867 CFE_ES_Main: CFE_ES_Main entering CORE_STARTUP state
+1980-001-01:03:51.53868 CFE_ES_CreateObjects: Starting Object Creation calls.
+1980-001-01:03:51.53868 CFE_ES_CreateObjects: Calling EarlyInit for CFE_CONFIG
+1980-001-01:03:51.53874 CFE_ES_CreateObjects: Calling EarlyInit for CFE_ES
+1980-001-01:03:51.53880 CFE_ES_CreateObjects: Calling EarlyInit for CFE_EVS
+1980-001-01:03:51.53882 CFE_EVS_EarlyInit: Event Log restored, n=0, c=20, f=1, m=1, o=215
+1980-001-01:03:51.53883 CFE_ES_CreateObjects: Calling EarlyInit for CFE_FS
+1980-001-01:03:51.53883 CFE_ES_CreateObjects: Calling EarlyInit for CFE_SB
+1980-001-01:03:51.53920 CFE_ES_CreateObjects: Calling EarlyInit for CFE_TBL
+1980-001-01:03:51.53970 CFE_ES_CreateObjects: Calling EarlyInit for CFE_TIME
+EVS Port1 1980-012-14:07:27.75405 66/1/CFE_ES 1: cFE ES Initialized: CFE_ES v7.0.1+dev0 (Draco) v7.0.1 Official Release, EDS disabled
+EVS Port1 1980-012-14:07:27.75408 66/1/CFE_ES 2: cFS Versions: cfe v7.0.1+dev0, osal v7.0.1+dev0, psp v7.0.1+dev0. cFE chksm 15689
+EVS Port1 1980-012-14:07:27.75410 66/1/CFE_ES 91: Version Info: Mission SampleMission, version (null)
+EVS Port1 1980-012-14:07:27.75413 66/1/CFE_ES 92: Build 202608190942 by root@localhost, config sample
+EVS Port1 1980-012-14:07:27.85041 66/1/CFE_EVS 1: cFE EVS Initialized: CFE_EVS v7.0.1+dev0 (Draco) v7.0.1 Official Release, EDS disabled
+1980-012-14:07:27.95054 CFE_SB_AppInit: Registered 4 events for filtering
+EVS Port1 1980-012-14:07:27.95059 66/1/CFE_SB 1: cFE SB Initialized: CFE_SB v7.0.1+dev0 (Draco) v7.0.1 Official Release, EDS disabled
+EVS Port1 1980-012-14:07:27.95062 66/1/CFE_SB 14: No subscribers for MsgId 0x808,sender CFE_SB
+EVS Port1 1980-012-14:07:28.05084 66/1/CFE_TBL 1: cFE TBL Initialized: CFE_TBL v7.0.1+dev0 (Draco) v7.0.1 Official Release, EDS disabled
+EVS Port1 1980-012-14:07:28.05085 66/1/CFE_SB 14: No subscribers for MsgId 0x808,sender CFE_TBL
+EVS Port1 1980-012-14:07:28.15113 66/1/CFE_TIME 1: cFE TIME Initialized: CFE_TIME v7.0.1+dev0 (Draco) v7.0.1 Official Release, EDS disabled
+EVS Port1 1980-012-14:07:28.15115 66/1/CFE_SB 14: No subscribers for MsgId 0x808,sender CFE_TIME
+1980-012-14:07:28.20095 CFE_ES_CreateObjects: Finished ES CreateObject table entries.
+1980-012-14:07:28.20096 CFE_ES_Main: CFE_ES_Main entering CORE_READY state
+OS_FileOpen_Impl():110:open(/dev/shm/osal:RAM/cfe_es_startup.scr): No such file or directory
+1980-012-14:07:28.20102 CFE_ES_StartApplications: Cannot Open Volatile Startup file: /ram/cfe_es_startup.scr, Trying Nonvolatile.
+1980-012-14:07:28.20105 CFE_ES_StartApplications: Opened ES App Startup file: /cf/cfe_es_startup.scr
+1980-012-14:07:28.20131 CFE_ES_ParseFileEntry: Loading shared library: /cf/cfe_assert.so
+1980-012-14:07:28.20152 [BEGIN] CFE FUNCTIONAL TEST
+1980-012-14:07:28.20153 [BEGIN] 01 CFE-STARTUP
+1980-012-14:07:28.20180 CFE_ES_ParseFileEntry: Loading shared library: /cf/sample_lib.so
+SAMPLE Lib Initialized.Sample Lib v7.0.0+dev0 (Draco) v7.0.1 Official Release, EDS disabled
+1980-012-14:07:28.20218 CFE_ES_ParseFileEntry: Loading file: /cf/sch_lab.so, APP: SCH_LAB
+1980-012-14:07:28.20264 CFE_ES_ParseFileEntry: Loading file: /cf/ci_lab.so, APP: CI_LAB
+1980-012-14:07:28.20309 CFE_ES_ParseFileEntry: Loading file: /cf/to_lab.so, APP: TO_LAB
+1980-012-14:07:28.20352 CFE_ES_ParseFileEntry: Loading file: /cf/sample_app.so, APP: SAMPLE_APP
+1980-012-14:07:28.20388 CFE_ES_ParseFileEntry: Loading file: /cf/lc.so, APP: LC
+1980-012-14:07:28.20429 CFE_ES_ParseFileEntry: Loading file: /cf/cf.so, APP: CF
+1980-012-14:07:28.20476 CFE_ES_ParseFileEntry: Loading file: /cf/ds.so, APP: DS
+1980-012-14:07:28.20516 CFE_ES_ParseFileEntry: Loading file: /cf/fm.so, APP: FM
+1980-012-14:07:28.20557 CFE_ES_ParseFileEntry: Loading file: /cf/hk.so, APP: HK
+1980-012-14:07:28.20593 CFE_ES_ParseFileEntry: Loading file: /cf/hs.so, APP: HS
+1980-012-14:07:28.20631 CFE_ES_ParseFileEntry: Loading file: /cf/mm.so, APP: MM
+1980-012-14:07:28.20668 CFE_ES_ParseFileEntry: Loading file: /cf/sc.so, APP: SC
+1980-012-14:07:28.20707 CFE_ES_ParseFileEntry: Loading file: /cf/md.so, APP: MD
+1980-012-14:07:28.20743 CFE_ES_ParseFileEntry: Loading file: /cf/cs.so, APP: CS
+1980-012-14:07:28.20785 CFE_ES_ParseFileEntry: Loading file: /cf/sbn.so, APP: SBN
+SCH Lab Initialized.SCH Lab v7.0.1+dev0 (Draco) v7.0.1 Official Release, EDS disabled
+EVS Port1 1980-012-14:07:28.25349 66/1/TO_LAB 1: TO Lab Initialized.TO Lab v7.0.1+dev0 (Draco) v7.0.1 Official Release, EDS disabled, Awaiting enable command.
+EVS Port1 1980-012-14:07:28.25352 66/1/CFE_SB 14: No subscribers for MsgId 0x808,sender TO_LAB
+EVS Port1 1980-012-14:07:28.25393 66/1/SAMPLE_APP 1: Sample App Initialized.Sample App v7.0.0+dev0 (Draco) v7.0.1 Official Release, EDS disabled
+EVS Port1 1980-012-14:07:28.25437 66/1/LC 56: WDT verify results: good = 0, bad = 0, unused = 176
+EVS Port1 1980-012-14:07:28.25463 66/1/LC 66: ADT verify results: good = 0, bad = 0, unused = 176
+EVS Port1 1980-012-14:07:28.25468 66/1/LC 23: LC use of Critical Data Store disabled, activity mask = 0x00991990
+EVS Port1 1980-012-14:07:28.25471 66/1/LC 2: LC Initialized. Version 7.0.1.0
+EVS Port1 1980-012-14:07:28.25512 66/1/CF 20: CF Initialized. Version 7.0.1.0
+EVS Port1 1980-012-14:07:28.25523 66/1/DS 10: Destination file table verify results: good entries = 6, bad = 0, unused = 10
+EVS Port1 1980-012-14:07:28.25541 66/1/DS 12: Filter table verify results: good entries = 14, bad = 0, unused = 242
+EVS Port1 1980-012-14:07:28.25559 66/1/FM 80: Free Space Table verify results: good entries = 3, bad = 0, unused = 5
+EVS Port1 1980-012-14:07:28.25572 66/1/DS 1: Application initialized, version 7.0.1.0, data at 0xffffab050448
+EVS Port1 1980-012-14:07:28.25576 66/1/FM 1: Initialization complete: version 7.0.1.0
+EVS Port1 1980-012-14:07:28.25602 66/1/HK 1: HK Initialized.  Version 7.0.1.0
+EVS Port1 1980-012-14:07:28.25642 66/1/HS 54: ExeCount verify results: good = 5, bad = 0, unused = 27
+EVS Port1 1980-012-14:07:28.25650 66/1/HS 50: AppMon verify results: good = 0, bad = 0, unused = 32
+EVS Port1 1980-012-14:07:28.25656 66/1/HS 52: EventMon verify results: good = 0, bad = 0, unused = 16
+EVS Port1 1980-012-14:07:28.25663 66/1/HS 56: MsgActs verify results: good = 2, bad = 0, unused = 6
+EVS Port1 1980-012-14:07:28.25665 66/1/MM 1: MM Initialized. Version 7.0.1.0
+1980-012-14:07:28.25670 HS_SysMonInit(): System Monitor using PSP device ID 0110ff05
+EVS Port1 1980-012-14:07:28.25738 66/1/SC 21: RTS table files not loaded at initialization = 0 of 4
+EVS Port1 1980-012-14:07:28.25746 66/1/MD 52: MD Dwell Tbl verify results: good = 0, bad = 0, unused = 25
+EVS Port1 1980-012-14:07:28.25749 66/1/MD 3: Recovered Dwell Table #1 is valid and has been copied to the MD App
+EVS Port1 1980-012-14:07:28.25753 66/1/SC 9: SC Initialized. Version 7.0.1.0
+EVS Port1 1980-012-14:07:28.25759 66/1/MD 52: MD Dwell Tbl verify results: good = 0, bad = 0, unused = 25
+EVS Port1 1980-012-14:07:28.25762 66/1/MD 3: Recovered Dwell Table #2 is valid and has been copied to the MD App
+EVS Port1 1980-012-14:07:28.25769 66/1/MD 52: MD Dwell Tbl verify results: good = 0, bad = 0, unused = 25
+EVS Port1 1980-012-14:07:28.25770 66/1/MD 3: Recovered Dwell Table #3 is valid and has been copied to the MD App
+EVS Port1 1980-012-14:07:28.25778 66/1/MD 52: MD Dwell Tbl verify results: good = 0, bad = 0, unused = 25
+EVS Port1 1980-012-14:07:28.25781 66/1/MD 3: Recovered Dwell Table #4 is valid and has been copied to the MD App
+EVS Port1 1980-012-14:07:28.25785 66/1/MD 7: Dwell Tables Recovered: 4, Dwell Tables Initialized: 0
+EVS Port1 1980-012-14:07:28.25787 66/1/MD 1: MD Initialized.  Version 7.0.1.0
+EVS Port1 1980-012-14:07:28.25790 66/1/CS 144: CS EEPROM Table verification results: good = 0, bad = 0, unused = 16
+EVS Port1 1980-012-14:07:28.25794 66/1/CS 107: CS EEPROM Table: No valid entries in the table
+EVS Port1 1980-012-14:07:28.25802 66/1/CS 143: CS Memory Table verification results: good = 0, bad = 0, unused = 16
+EVS Port1 1980-012-14:07:28.25805 66/1/CS 107: CS Memory Table: No valid entries in the table
+EVS Port1 1980-012-14:07:28.25814 66/1/CS 139: CS Tables Table verification results: good = 1, bad = 0, unused = 23
+EVS Port1 1980-012-14:07:28.25820 66/1/SBN 2: SBN subscribed to command pipe SBN_CMD_MID 0x18FA
+EVS Port1 1980-012-14:07:28.25825 66/1/CS 142: CS Apps Table verification results: good = 0, bad = 0, unused = 24
+EVS Port1 1980-012-14:07:28.25828 66/1/CS 108: CS Apps Table: No valid entries in the table
+EVS Port1 1980-012-14:07:28.25831 66/1/CS 127: OS Text Segment disabled due to platform
+EVS Port1 1980-012-14:07:28.25833 66/1/CS 1: CS Initialized. Version 7.0.1.0
+CFE_PSP(Linux_SysMon): Started CPU utilization monitoring on 8 CPU(s)
+EVS Port1 1980-012-14:07:28.26687 66/1/HS 1: HS Initialized.  Version 7.0.1.0
+EVS Port1 1980-012-14:07:28.30584 66/1/FM 72: Child Task initialization complete
+1980-012-14:07:28.50161 CI_LAB listening on UDP port: 1234
+EVS Port1 1980-012-14:07:28.50163 66/1/CI_LAB 3: CI Lab Initialized.CI Lab App v7.0.1+dev0 (Draco) v7.0.1 Official Release, EDS disabled
+1980-012-14:07:28.50846 CFE_ES_Main: CFE_ES_Main entering APPS_INIT state
+1980-012-14:07:28.50847 CFE_ES_Main: CFE_ES_Main entering OPERATIONAL state
+EVS Port1 1980-012-14:07:28.50866 66/1/SBN 4: checking if module (UDP) already loaded
+OS_GenericSymbolLookup_Impl():114:SBN_UDP_Ops: ./core-cpu1: undefined symbol: SBN_UDP_Ops
+OS_GenericSymbolLookup_Impl():114:SBN_UDP_Ops: ./cf/cfe_assert.so: undefined symbol: SBN_UDP_Ops
+OS_GenericSymbolLookup_Impl():114:SBN_UDP_Ops: ./cf/sample_lib.so: undefined symbol: SBN_UDP_Ops
+OS_GenericSymbolLookup_Impl():114:SBN_UDP_Ops: ./cf/sch_lab.so: undefined symbol: SBN_UDP_Ops
+OS_GenericSymbolLookup_Impl():114:SBN_UDP_Ops: ./cf/ci_lab.so: undefined symbol: SBN_UDP_Ops
+OS_GenericSymbolLookup_Impl():114:SBN_UDP_Ops: ./cf/to_lab.so: undefined symbol: SBN_UDP_Ops
+OS_GenericSymbolLookup_Impl():114:SBN_UDP_Ops: ./cf/sample_app.so: undefined symbol: SBN_UDP_Ops
+OS_GenericSymbolLookup_Impl():114:SBN_UDP_Ops: ./cf/lc.so: undefined symbol: SBN_UDP_Ops
+OS_GenericSymbolLookup_Impl():114:SBN_UDP_Ops: ./cf/cf.so: undefined symbol: SBN_UDP_Ops
+OS_GenericSymbolLookup_Impl():114:SBN_UDP_Ops: ./cf/ds.so: undefined symbol: SBN_UDP_Ops
+OS_GenericSymbolLookup_Impl():114:SBN_UDP_Ops: ./cf/fm.so: undefined symbol: SBN_UDP_Ops
+OS_GenericSymbolLookup_Impl():114:SBN_UDP_Ops: ./cf/hk.so: undefined symbol: SBN_UDP_Ops
+OS_GenericSymbolLookup_Impl():114:SBN_UDP_Ops: ./cf/hs.so: undefined symbol: SBN_UDP_Ops
+OS_GenericSymbolLookup_Impl():114:SBN_UDP_Ops: ./cf/mm.so: undefined symbol: SBN_UDP_Ops
+OS_GenericSymbolLookup_Impl():114:SBN_UDP_Ops: ./cf/sc.so: undefined symbol: SBN_UDP_Ops
+OS_GenericSymbolLookup_Impl():114:SBN_UDP_Ops: ./cf/md.so: undefined symbol: SBN_UDP_Ops
+OS_GenericSymbolLookup_Impl():114:SBN_UDP_Ops: ./cf/cs.so: undefined symbol: SBN_UDP_Ops
+OS_GenericSymbolLookup_Impl():114:SBN_UDP_Ops: ./cf/sbn.so: undefined symbol: SBN_UDP_Ops
+EVS Port1 1980-012-14:07:28.50888 66/1/SBN 4: symbol not yet loaded (SBN_UDP_Ops)
+EVS Port1 1980-012-14:07:28.50889 66/1/SBN 4: loading module (Name=UDP, File=/cf/sbn_udp.so)
+EVS Port1 1980-012-14:07:28.50904 66/1/SBN 4: validating symbol load (SBN_UDP_Ops)
+EVS Port1 1980-012-14:07:28.50907 66/1/SBN 4: initializing protocol module
+SBN_UDP Lib Initialized.
+EVS Port1 1980-012-14:07:28.50910 66/1/SBN 4: protocol module initialized
+EVS Port1 1980-012-14:07:28.50912 66/1/SBN 4: checking if module (Remap) already loaded
+OS_GenericSymbolLookup_Impl():114:SBN_F_Remap: ./core-cpu1: undefined symbol: SBN_F_Remap
+OS_GenericSymbolLookup_Impl():114:SBN_F_Remap: ./cf/cfe_assert.so: undefined symbol: SBN_F_Remap
+OS_GenericSymbolLookup_Impl():114:SBN_F_Remap: ./cf/sample_lib.so: undefined symbol: SBN_F_Remap
+OS_GenericSymbolLookup_Impl():114:SBN_F_Remap: ./cf/sch_lab.so: undefined symbol: SBN_F_Remap
+OS_GenericSymbolLookup_Impl():114:SBN_F_Remap: ./cf/ci_lab.so: undefined symbol: SBN_F_Remap
+OS_GenericSymbolLookup_Impl():114:SBN_F_Remap: ./cf/to_lab.so: undefined symbol: SBN_F_Remap
+OS_GenericSymbolLookup_Impl():114:SBN_F_Remap: ./cf/sample_app.so: undefined symbol: SBN_F_Remap
+OS_GenericSymbolLookup_Impl():114:SBN_F_Remap: ./cf/lc.so: undefined symbol: SBN_F_Remap
+OS_GenericSymbolLookup_Impl():114:SBN_F_Remap: ./cf/cf.so: undefined symbol: SBN_F_Remap
+OS_GenericSymbolLookup_Impl():114:SBN_F_Remap: ./cf/ds.so: undefined symbol: SBN_F_Remap
+OS_GenericSymbolLookup_Impl():114:SBN_F_Remap: ./cf/fm.so: undefined symbol: SBN_F_Remap
+OS_GenericSymbolLookup_Impl():114:SBN_F_Remap: ./cf/hk.so: undefined symbol: SBN_F_Remap
+OS_GenericSymbolLookup_Impl():114:SBN_F_Remap: ./cf/hs.so: undefined symbol: SBN_F_Remap
+OS_GenericSymbolLookup_Impl():114:SBN_F_Remap: ./cf/mm.so: undefined symbol: SBN_F_Remap
+OS_GenericSymbolLookup_Impl():114:SBN_F_Remap: ./cf/sc.so: undefined symbol: SBN_F_Remap
+OS_GenericSymbolLookup_Impl():114:SBN_F_Remap: ./cf/md.so: undefined symbol: SBN_F_Remap
+OS_GenericSymbolLookup_Impl():114:SBN_F_Remap: ./cf/cs.so: undefined symbol: SBN_F_Remap
+OS_GenericSymbolLookup_Impl():114:SBN_F_Remap: ./cf/sbn.so: undefined symbol: SBN_F_Remap
+OS_GenericSymbolLookup_Impl():114:SBN_F_Remap: ./cf/sbn_udp.so: undefined symbol: SBN_F_Remap
+EVS Port1 1980-012-14:07:28.50926 66/1/SBN 4: symbol not yet loaded (SBN_F_Remap)
+EVS Port1 1980-012-14:07:28.50929 66/1/SBN 4: loading module (Name=Remap, File=/cf/sbn_f_remap.so)
+EVS Port1 1980-012-14:07:28.50942 66/1/SBN 4: validating symbol load (SBN_F_Remap)
+EVS Port1 1980-012-14:07:28.50946 66/1/SBN 4: initializing filter module
+EVS Port1 1980-012-14:07:28.50964 66/1/SBN 4096: SBN_F_Remap Lib Initialized.
+EVS Port1 1980-012-14:07:28.50967 66/1/SBN 4: filter module initialized
+EVS Port1 1980-012-14:07:28.50968 66/1/SBN 4: configuring peer (SC=66, CPU=1)...
+EVS Port1 1980-012-14:07:28.50971 66/1/SBN 4: found new highest net id: 0
+EVS Port1 1980-012-14:07:28.50973 66/1/SBN 4: increasing net count to 1
+EVS Port1 1980-012-14:07:28.50975 66/1/SBN 4: peer is this processor: loading net 0
+EVS Port1 1980-012-14:07:28.50978 66/1/SBN 258: configuring net (NetData=0xffffaab7d8ec, Address=127.0.0.1:3234)
+EVS Port1 1980-012-14:07:28.50981 66/1/SBN 258: addr host: '127.0.0.1'
+EVS Port1 1980-012-14:07:28.50990 66/1/SBN 258: addr port: '3234'
+EVS Port1 1980-012-14:07:28.50993 66/1/SBN 258: configured (NetData=0xffffaab7d8ec)
+EVS Port1 1980-012-14:07:28.50994 66/1/SBN 4: configuring peer (SC=66, CPU=2)...
+EVS Port1 1980-012-14:07:28.50996 66/1/SBN 4: peer is other processor: loading peer onto net 0
+EVS Port1 1980-012-14:07:28.50999 66/1/SBN 258: configuring peer (SC=66, CPU=2, Address=127.0.0.1:3235)
+EVS Port1 1980-012-14:07:28.51002 66/1/SBN 258: addr host: '127.0.0.1'
+EVS Port1 1980-012-14:07:28.51008 66/1/SBN 258: addr port: '3235'
+EVS Port1 1980-012-14:07:28.51011 66/1/SBN 258: configured peer (SC=66, CPU=2, Address=127.0.0.1:3235)
+EVS Port1 1980-012-14:07:28.51013 66/1/SBN 4: configuring peer (SC=66, CPU=3)...
+EVS Port1 1980-012-14:07:28.51014 66/1/SBN 4: peer is other processor: loading peer onto net 0
+EVS Port1 1980-012-14:07:28.51017 66/1/SBN 258: configuring peer (SC=66, CPU=3, Address=127.0.0.1:3236)
+EVS Port1 1980-012-14:07:28.51019 66/1/SBN 258: addr host: '127.0.0.1'
+EVS Port1 1980-012-14:07:28.51025 66/1/SBN 258: addr port: '3236'
+EVS Port1 1980-012-14:07:28.51028 66/1/CFE_EVS 44: Events squelched, AppName = SBN
+EVS Port1 1980-012-14:07:28.55409 66/1/TO_LAB 19: L523 TO Lab subscribed to 37 messages from the table
+EVS Port1 1980-012-14:07:28.77864 66/1/SBN 5: Net 0 has 2 peers
+EVS Port1 1980-012-14:07:28.77867 66/1/SBN 5: initializing net: 0 peer: 0: sc: 66 cpu: 2
+EVS Port1 1980-012-14:07:28.77870 66/1/CFE_EVS 44: Events squelched, AppName = SBN
+EVS Port1 1980-012-14:07:29.54826 66/1/SBN 8: Processing all subscriptions...
+EVS Port1 1980-012-14:07:29.00006 66/1/CFE_TIME 21: Stop FLYWHEEL
+EVS Port1 1980-012-14:07:29.09994 66/1/SBN 8: Processing all subscriptions...
+.EVS Port1 1980-012-14:07:34.70004 66/1/SC 73: RTS Number 002 Started
+EVS Port1 1980-012-14:07:35.50016 66/1/SC 52: No-op command. Version 7.0.1.0
+.EVS Port1 1980-012-14:07:40.50022 66/1/SC 52: No-op command. Version 7.0.1.0
+EVS Port1 1980-012-14:07:45.49801 66/1/SC 86: RTS 002 Execution Completed
+EVS Port1 1980-012-14:07:45.49809 66/1/SC 52: No-op command. Version 7.0.1.0
+.EVS Port1 1980-012-14:07:51.49444 66/1/CI_LAB 7: CI_LAB first uplink from localhost:37180 (24 bytes)
+EVS Port1 1980-012-14:07:51.54928 66/1/TO_LAB 3: TO telemetry output enabled for 127.0.0.1:2234
+EVS Port1 1980-012-14:07:51.54937 66/1/TO_LAB 13: L241 TO AddPkt 0x89c, QoS 0.0, limit 4
+.................1980-012-14:09:33.20727 CFE_ES_RunExceptionScan: ExceptionID 0x1110002 in TaskID 0: Caught SIGINT
+1980-012-14:09:33.20729 CFE_ES_RunExceptionScan: Maximum Processor Reset count reached (2)
+CFE_PSP: Exiting cFE with POWERON Reset status.
+CFE_PSP: Critical Data Store Shared memory segment removed
+Reset Area Shared memory segment removed
+User Reserved Area Shared memory segment removed
+
+CFE_PSP: Shutdown initiated - Exiting cFE
+CI delete callback -- Closing CI Network socket.
+TO delete callback -- Closing TO Network socket.

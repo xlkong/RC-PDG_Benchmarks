@@ -1,0 +1,3 @@
+H= 25ms: mean active bits/edge 41.2 of 60 (31% pruned)
+H= 50ms: mean active bits/edge 46.9 of 60 (22% pruned)
+H=100ms: mean active bits/edge 50.0 of 60 (17% pruned)
