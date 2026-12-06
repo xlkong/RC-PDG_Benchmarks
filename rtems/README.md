@@ -29,7 +29,7 @@ online query engine plugged in and measured.
   (19,803 queries), backing Table II and Figure 3c of the paper.
 - `gen.log` — output of the summary-generation step.
 
-## Toolchain (what we tested with)
+## Toolchain
 
 - RTEMS 6 source-builder toolchain for SPARC: binutils 2.43,
   GCC 13.3.0, newlib, GDB 17.2

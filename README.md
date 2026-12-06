@@ -1,8 +1,6 @@
-# RC-PDG Artifact
+# RC-PDG Artifacts
 
-Code and data for the paper
-
-> **RC-PDG: Bounded-Horizon Impact Analysis for On-Board Satellite Software** (SpaceSec 2027)
+Code and data for the RC-PDG paper
 
 Everything behind the numbers in the evaluation section lives here.
 
