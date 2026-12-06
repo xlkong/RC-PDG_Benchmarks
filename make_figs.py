@@ -17,7 +17,7 @@ BLUE = "#1f4e79"; LBLUE = "#dce9f7"; GOLD = "#8a6d1a"; LGOLD = "#fdf3d8"
 RED = "#a33"; GRAY = "#999999"
 
 # ------------------------------------------------- fig_example: timeline
-fig, ax = plt.subplots(figsize=(7.0, 1.75))
+fig, ax = plt.subplots(figsize=(7.0, 1.55))
 
 rows = {"$T_s$ (10 ms)": 2, "$T_e$ (20 ms)": 1, "$T_c$ (20 ms)": 0}
 jobs = {  # (start, end, label)
@@ -142,7 +142,7 @@ plt.close(fig)
 # 19,803 queries, 2026-11-05)
 # cFS measured data (cfs/ analyze_result.json, native aarch64,
 # 604 queries, 2026-12-05)
-fig = plt.figure(figsize=(7.0, 3.1))
+fig = plt.figure(figsize=(7.0, 2.7))
 gs = fig.add_gridspec(2, 2, height_ratios=[1.1, 1.0])
 ax1 = fig.add_subplot(gs[0, 0]); ax2 = fig.add_subplot(gs[0, 1])
 ax3 = fig.add_subplot(gs[1, 0]); ax4 = fig.add_subplot(gs[1, 1])
@@ -208,7 +208,7 @@ ax3.set_xticks(xs)
 ax3.set_xticklabels([str(h) for h in H], fontsize=7)
 ax3.set_xlabel("query horizon $H$ (ms)", fontsize=7.5)
 ax3.set_ylabel("impacted nodes", fontsize=8)
-ax3.set_ylim(0, 3.8)
+ax3.set_ylim(0, 4.6)
 ax3.tick_params(axis="y", labelsize=7)
 ax3.set_title("(c) Emulated target: precision vs. horizon "
               "(19,803 queries)", fontsize=8)
@@ -223,7 +223,7 @@ edge_c_t = [1.43, 1.48, 1.54, 2.03, 2.57]
 edge_c_tv = [1.43, 1.48, 1.54, 2.02, 2.05]
 
 ax4.plot(xc, imp_c_static, "s--", color=GRAY, lw=1.0, ms=3.5)
-ax4.text(4.05, 2.82, "static impact set = 2.70\n(scans 78 edges/q)",
+ax4.text(4.05, 3.15, "static impact set = 2.70",
          fontsize=6, color=GRAY, va="bottom", ha="right")
 ax4.plot(xc, imp_c_tv, "o-", color=BLUE, lw=1.2, ms=3.5,
          label="RC-PDG impact set")
@@ -235,13 +235,13 @@ ax4.set_xticks(xc)
 ax4.set_xticklabels([str(h) for h in Hc], fontsize=7)
 ax4.set_xlabel("query horizon $H$ (s)", fontsize=7.5)
 ax4.set_ylabel("nodes / edges per query", fontsize=7.5)
-ax4.set_ylim(0, 5.4)
+ax4.set_ylim(0, 6.4)
 ax4.tick_params(axis="y", labelsize=7)
-ax4.set_title("(d) cFS: per-query precision (604 queries)",
+ax4.set_title("(d) cFS: per-query precision (302 origins/horizon)",
               fontsize=8)
 ax4.legend(fontsize=6, frameon=False, loc="upper left")
 
-fig.tight_layout(pad=0.3)
+fig.tight_layout(pad=0.3, w_pad=2.0)
 fig.savefig("fig_eval.pdf")
 plt.close(fig)
 

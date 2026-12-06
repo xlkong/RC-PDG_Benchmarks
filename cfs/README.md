@@ -16,7 +16,7 @@ Scripts (pure Python 3, no third-party dependencies):
   and the `ds` filter table. Emits `model.json`: 20 nodes, 78 edges,
   96 message IDs resolved. No source-code analysis is involved. Set
   `CFS_SRC` to your cFS source tree root (default
-  `/home/xysec/workspace/cfs_runtime_src`).
+  `~/cfs_runtime_src`).
 - `cfs_analyze.py` — the offline RC-PDG analysis on the extracted
   model. It simulates the phase-aligned schedule over a 100 s window
   (668 publication instances; the exact LCM hyperperiod of the pairwise

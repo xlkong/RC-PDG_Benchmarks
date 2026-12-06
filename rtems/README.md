@@ -56,6 +56,18 @@ have been retained by a query anchored at the corresponding write's
 recorded production-time context, using a horizon constructed to cover
 the observed read; flows beyond that horizon are not counted as misses.
 
+## Model–execution alignment
+
+During bring-up, integration testing caught two mismatches between this
+workload and the modeled timing semantics: buffer accesses fired at task
+release instead of inside the modeled execution windows, and release
+phases drifted off the schedule grid over time. Both were fixed on the
+workload side, not in the model — `periodic_task` in `app.c` now waits
+until the modeled window start (`rel + wa`) before touching buffers,
+and releases are recomputed on the absolute hyperperiod grid so
+overshoot never shifts the grid. The reported campaign (`run5.log`)
+was measured after these fixes.
+
 ## Things to keep in mind
 
 - The workload is synthetic — we wrote it for this study.

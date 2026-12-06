@@ -16,7 +16,7 @@ import socket, subprocess, time, json, sys, signal, threading, os
 DUR = int(sys.argv[1]) if len(sys.argv) > 1 else 90
 RUN_DIR = os.environ.get(
     'CFS_RUN_DIR',
-    '/home/xysec/workspace/cfs_runtime_src/build-native_std/exe/cpu1')
+    os.path.expanduser('~/cfs_runtime_src/build-native_std/exe/cpu1'))
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, 'trace.jsonl')
 

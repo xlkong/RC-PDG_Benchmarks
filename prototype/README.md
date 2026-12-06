@@ -30,6 +30,23 @@ python rcpdg_prototype.py   # prints per-benchmark results and writes results.js
 
 Takes about half a minute.
 
+## Demo and tests
+
+```bash
+python demo.py             # guided walkthrough of one benchmark, ~1 s
+python test_prototype.py   # unit tests, ~30 s
+```
+
+`demo.py` walks through the multirate benchmark (the paper's running
+example) step by step: baseline candidates, constraint pruning with
+two pruned edges spelled out, one realized execution, and a
+bounded-horizon impact query. Handy if you want to see what the
+analysis does before reading the code.
+
+`test_prototype.py` checks the published per-benchmark pruning counts,
+the SR/DB, StR/FrC, and MoR/MoC paired semantics, zero-miss soundness
+on all nine benchmarks, and query-level coverage on a few of them.
+
 ## Measured results
 
 | Benchmark | Executions | Contexts | Base edges | Kept | Ever realized | R_E | Over-approx | Missed edges |

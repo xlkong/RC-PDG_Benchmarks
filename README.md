@@ -50,7 +50,9 @@ mean R_E             : 57.4%
 ```
 
 Full results are written to `prototype/results.json`. The whole run
-takes about half a minute.
+takes about half a minute. `prototype/demo.py` walks through one
+benchmark step by step, and `prototype/test_prototype.py` runs the
+unit tests (pruning counts, paired semantics, zero-miss checks).
 
 For the RTEMS/QEMU experiments you will need an RTEMS 6 SPARC/LEON3
 toolchain and QEMU — `rtems/README.md` has the details.

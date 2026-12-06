@@ -2,12 +2,12 @@
 """Extract an app/message dependence model from the cFS source tree.
 Outputs model.json next to this script. Run on the target board.
 Set CFS_SRC to the cFS source tree root (default:
-/home/xysec/workspace/cfs_runtime_src).
+~/cfs_runtime_src).
 """
 import os, re, json, glob
 
 SRC = os.environ.get(
-    'CFS_SRC', '/home/xysec/workspace/cfs_runtime_src')
+    'CFS_SRC', os.path.expanduser('~/cfs_runtime_src'))
 OUT_DIR = os.path.dirname(os.path.abspath(__file__))
 APPS = ['ci_lab', 'to_lab', 'sample_app', 'lc', 'cf', 'ds', 'fm', 'hk',
         'hs', 'mm', 'sc', 'md', 'cs', 'sbn', 'sch_lab']
